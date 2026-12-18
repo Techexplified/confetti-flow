@@ -33,3 +33,8 @@ redirect_urls = [
 url = "https://confetti-flow.vercel.app/api/storefront"
 subpath = "confetti"
 prefix = "apps"
+
+
+
+[network_access]
+allowed_sources=["https://confetti-flow.vercel.app"]
